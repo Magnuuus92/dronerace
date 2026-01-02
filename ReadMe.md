@@ -1,5 +1,9 @@
-I NOJOIN blir blir teksten "both deliveries finalized" trigget før den skal.
-missing! Noter klumpete/ikke-deterministisk utskrift og hva det sier om delte ressurser (Console).
+fjernet join i NOJOIN. Da blir blir teksten "both deliveries finalized" trigget før den skal.
 
-Implementer droneflyvning med Task og TaskCompletionSource (en TCS per drone som signaliserer når ruten er ferdig).
-Simuler minst ett feilscenario (for eksempel negativ DelayMs eller et kunstig “motorfeil” på et bestemt checkpoint) og bekreft at feil propageres via TCS/Task.Exception.
+ikke ferdig:
+
+1. Noter klumpete/ikke-deterministisk utskrift og hva det sier om delte ressurser (Console).
+
+2. Simuler minst ett feilscenario (for eksempel negativ DelayMs eller et kunstig “motorfeil” på et bestemt checkpoint) og bekreft at feil propageres via TCS/Task.Exception.
+
+Leverer inn det jeg har til nå. Så får jeg legge til noen feilscenarioer senere og levere inn på nytt om det blir tid.
